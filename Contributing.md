@@ -1,3 +1,5 @@
+Feel free to open PRs.
+
 Working development branch is https://github.com/elemental-design/vx-primitives/tree/develop
 
 PRs should be opened against this branch.
